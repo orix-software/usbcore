@@ -1,0 +1,44 @@
+[package]
+name = "usbcore"
+version = "2026.4"
+authors = [ "nobody@nobody.fr",]
+license = "MIT OR Apache-2.0"
+edition = "2018"
+cpu = "6502"
+readme = ""
+repository = ""
+documentation = ""
+description = ""
+homepage = ""
+buildfolder = "build"
+packagetype = "tgz,opk"
+codetype = "rom"
+templatecode = "asm_rom_tpl"
+pathsrc = "src"
+oricutron_replace_autoboot_run = "True"
+asm_bin_tpl_version = "2024.4"
+asm_rom_tpl_version = "2024.4"
+orixsdk_version = "2023.3.0"
+default_github_action_version = "2025.2"
+default_generatedoc_version = "2025.4"
+orix_minimal_kernel_version = "2024.1"
+orix_run_pre_script = ""
+md2hlp = "yes"
+enable_publish = "True"
+enable_build = "True"
+lib = "True"
+rom_compatible = "False"
+rambank = "True"
+web_doc_command = "mkdocs build"
+oricutron_path = "/mnt/c/Users/plifp/SynologyDrive/oric/github/oricutron_access_to_direct_usb_host_device/oricutron"
+docsfolder = "mkdocs/docs/"
+mike_management = "False"
+
+[dependencies]
+orixsdk = "2023.3"
+usblib = "2026.4"
+ch376lib = "2025.4"
+
+[dynamiclibs]
+
+[srcfolders]
